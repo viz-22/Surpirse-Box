@@ -1,14 +1,13 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Heart, Sparkles } from 'lucide-react';
+import SKY_IMAGE_URL from '../assets/images/universe_dream_sky_1795724589201.jpg';
 
 interface IntroUniverseProps {
   recipientName: string;
   paused: boolean;
   onOpenSurprise: () => void;
 }
-
-const SKY_IMAGE_URL = '/src/assets/images/universe_dream_sky_1795724589201.jpg';
 
 const NIGHT_STARS = Array.from({ length: 28 }, (_, i) => {
   const s = (i * 47 + 19) % 100;

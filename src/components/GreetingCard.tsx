@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Heart, Music, Pause, Play } from 'lucide-react';
+import BOUQUET_IMAGE_URL from '../assets/images/keepsake_bouquet_art_1795723330758.jpg';
 import { LOVE_SONG_LYRICS } from '../utils/loveSongPlayer';
 import type { ProposalConfig } from '../utils/proposalLogic';
 
@@ -11,8 +12,6 @@ interface GreetingCardProps {
   songBar: number;
   onToggleSong: () => void;
 }
-
-const BOUQUET_IMAGE_URL = '/src/assets/images/keepsake_bouquet_art_1795723330758.jpg';
 
 export function GreetingCard({
   config,
