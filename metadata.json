@@ -1,0 +1,6 @@
+{
+  "name": "Raya × Vizzy — The Little Universe of Love",
+  "description": "An interactive 3D romantic universe, love story, and keepsake greeting card created exclusively for Raya by Vizzy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
